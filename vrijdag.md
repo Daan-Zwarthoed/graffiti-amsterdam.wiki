@@ -1,5 +1,5 @@
 ## Tim
-De videos toegevoegd en ingekort. De huizenprijs per wijk opgezocht en toegevoegd. 
+De videos toegevoegd en ingekort. De huizenprijs per wijk (dataset) opgezocht en toegevoegd. 
 
 ## Daan
-Wiki readme geschreven, vormgeving feedback verwerkt, wat errors gefixt
+Wiki readme geschreven, vormgeving feedback verwerkt en wat errors opgelost.
