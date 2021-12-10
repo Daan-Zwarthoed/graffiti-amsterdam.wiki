@@ -12,3 +12,6 @@
 
 ## Vrijdag
 * [Vrijdag](https://github.com/Daan-Zwarthoed/graffiti-amsterdam/wiki/vrijdag)
+
+## Reflectie
+* [Reflectie](https://github.com/Daan-Zwarthoed/graffiti-amsterdam/wiki/reflectie)
