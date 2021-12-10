@@ -1,5 +1,5 @@
 ## Tim
-geen idee
+Een klein beetje vormgeving gecodeerd.
 
 ## Daan
-Klein beetje feedback van Tim verwerkt
+Klein beetje feedback van Tim verwerkt.
